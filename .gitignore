@@ -1,0 +1,7 @@
+# Ignore everything in local workspace (source code, keystores, secrets, builds)
+*
+
+# Allow ONLY the signed release APK and download README in this distribution repo
+!.gitignore
+!README.md
+!app-release.apk
