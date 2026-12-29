@@ -4,8 +4,8 @@ Aplikasi pelacak siklus menstruasi, 4 fase biologis, mood, dan gejala harian yan
 
 ## Unduh v1.0.0
 
-- **APK Resmi**: [`app-release.apk`](./app-release.apk) (15,09 MB · Android 9+ / API 28+)
-- **SHA-256**: `5BEF4632573C521D44B8B74BAAD9C8D7FA875F20686385ED86075DF9FEDA45D7`
+- **APK Resmi**: [`app-release.apk`](./app-release.apk) (15,88 MB · Android 9+ / API 28+)
+- **SHA-256**: `C332469D12D4AB532EB49CFDD827CE93EEBFE5EFFFD89B9F65369D05C586C922`
 
 ### Ringkasan Privasi
 - **0 izin `INTERNET`**: seluruh data dan perhitungan siklus berjalan 100% di HP kamu.
